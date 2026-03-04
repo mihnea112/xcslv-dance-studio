@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #c89c5b;
+  --color-background-light: #f8f7f6;
+  --color-background-dark: #0B0B0B;
+  --color-surface-dark: #1a1612;
+  --color-surface-light: #ffffff;
+  
+  --font-display: "Manrope", sans-serif;
+  --font-sans: "Manrope", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    @apply bg-background-dark text-slate-100 font-sans;
+  }
+}
+
